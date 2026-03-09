@@ -1,0 +1,29 @@
+{{#if singleAirline.flights.length}}
+
+<table class="ui unstackable striped table">
+  <thead>
+    <tr>
+      <th>Destination</th>
+      <th>Time</th>
+      <th>Duration</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    {{#each singleAirline.flights}}
+      <tr>
+        <td>{{destination}}</td>
+        <td>{{time}}</td>
+        <td>{{duration}}</td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>
+
+{{else}}
+
+<h3 class="ui message">
+  Empty airline collection!
+</h3>
+
+{{/if}}

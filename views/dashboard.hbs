@@ -1,0 +1,40 @@
+{{> menu id="dashboard"}}
+
+<section class="ui left aligned middle aligned segment">
+  <h2>Airline App Dashboard</h2>
+
+  {{#unless airlines}}
+    <h3 class="ui message">
+      Start adding your airlines!
+    </h3>
+  {{/unless}}
+
+{{#each airlines}}
+  <section class="ui left aligned middle aligned segment">
+
+    <img src="/{{image}}" class="ui small left floated image">
+
+    <h3 class="ui header">
+      {{title}}
+    </h3>
+
+{{#if flights.length}}
+      <p>Total flights: {{flights.length}}</p>
+    {{else}}
+      <p>Empty airline collection!</p>
+    {{/if}}
+
+  <a href="/flight/{{id}}" class="ui small primary button">
+  <i class="plane icon"></i>
+  View Details
+  </a>
+
+    <div class="ui clearing divider"></div>
+
+  </section>
+{{/each}}
+<footer class="app-footer">
+  <h3>AIRLINE FLIGHTS APP</h3>
+  <p>CA1 project for the WebApp Development Module.</p>
+</footer>
+</section>

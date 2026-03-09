@@ -3,12 +3,99 @@ html {
   font-size: 16px;
 }
 
-*, *:before, *:after {
+*,
+*:before,
+*:after {
   box-sizing: inherit;
 }
 
 body {
   font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
   margin: 2em;
-  background-color: lightgrey;
+  background-color: rgb(224, 211, 190);
+}
+
+.ui.menu {
+  background-color: #6d6c586f !important;
+}
+
+.ui.menu .item a {
+  color: #000000 !important;
+  font-size: 22px;
+  letter-spacing: 1.5px;
+}
+
+.ui.menu .item:hover {
+  background-color: #32313184 !important;
+}
+
+.app-footer {
+  background-color: #1d1d1d6f;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 2em;
+  margin-top: 2em;
+}
+
+.app-footer h3 {
+  letter-spacing: 2px;
+}
+.app-footer p {
+  font-size: 0.9rem;
+}
+
+.ui.segment {
+  background-image: url("/fon.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #00000026;
+}
+
+.ui.button {
+  background-color: #53535370 !important;
+  color: #000000 !important;
+  transition: 0.2s;
+}
+
+.ui.button:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 15px #00000033;
+}
+
+h2 {
+    font-size: 1.8em;
+  margin-bottom: 20px;
+}
+.about-card {
+  background: #ffffffeb !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px #0000001f;
+}
+
+.ui.table {
+  background: transparent !important;
+}
+
+.ui.table thead th {
+  background: transparent !important;
+}
+.contact-block {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.stats-bottom {
+  margin-top: 20px;
+  text-align: center;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
 }

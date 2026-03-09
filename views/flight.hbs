@@ -1,0 +1,20 @@
+{{> menu id="dashboard"}}
+
+<section class="ui center aligned middle aligned segment">
+  <h2 class="ui header">
+    {{singleAirline.title}}
+  </h2>
+  {{> listflights}}
+
+  <div style="margin-top:20px; text-align:center;">
+  <a href="/dashboard" class="ui grey button">
+    <i class="arrow left icon"></i>
+    Back to Dashboard
+  </a>
+</div>
+
+  <footer class="app-footer">
+  <h3>AIRLINE FLIGHTS APP</h3>
+  <p>CA1 project for the WebApp Development Module.</p>
+</footer>
+</section>

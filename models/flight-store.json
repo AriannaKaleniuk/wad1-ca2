@@ -1,0 +1,96 @@
+{
+  "flightCollection": [
+    {
+      "id": "01",
+      "title": "Ryanair",
+      "country": "Ireland",
+      "image": "ryanair.jpg",
+      "flights": [
+        {
+          "id": "101",
+          "destination": "Barcelona",
+          "time": "09:30",
+          "duration": "2h 5m"
+        },
+        {
+          "id": "102",
+          "destination": "Paris",
+          "time": "12:15",
+          "duration": "2h 40m"
+        },
+        {
+          "id": "103",
+          "destination": "Chernivtsi",
+          "time": "18:05",
+          "duration": "2h 55m"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Aer Lingus",
+      "country": "Ireland",
+      "image":"aer-lingus.jpg",
+      "flights": [
+        {
+          "id": "201",
+          "destination": "London",
+          "time": "08:20",
+          "duration": "1h 50m"
+        },
+        {
+          "id": "202",
+          "destination": "New York",
+          "time": "12:00",
+          "duration": "11h 40m"
+        },
+        {
+          "id": "203",
+          "destination": "Amsterdam",
+          "time": "16:35",
+          "duration": "1h 35m"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Qatar Airways",
+      "country": "Qatar",
+      "image": "qatar-airways.jpg",
+      "flights": [
+        {
+          "id": "301",
+          "destination": "Aksu",
+          "time": "10:15",
+          "duration": "7h 00m"
+        },
+        {
+          "id": "302",
+          "destination": "Frankfurt",
+          "time": "13:40",
+          "duration": "2h 05m"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Emirates",
+      "country": "United Arab Emirates",
+      "image": "emirates.jpg",
+      "flights": [
+        {
+          "id": "401",
+          "destination": "Dubai",
+          "time": "11:25",
+          "duration": "7h 55m"
+        },
+        {
+          "id": "402",
+          "destination": "Doha",
+          "time": "19:10",
+          "duration": "7h 05m"
+        }
+      ]
+    }
+  ]
+}
