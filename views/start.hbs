@@ -6,51 +6,6 @@
     Here you will find a collection of airline routes designed to help users explore destinations around the world.
   </p>
 
-<h3 class="ui header">App Statistics</h3>
-
-<p>
-  The Airline Flights app now contains:
-</p>
-
-{{#with stats}}
-  <div class="ui center aligned grid">
-
-    <div class="five wide column">
-      <div class="ui statistic">
-        <div class="value">
-          <i class="plane icon"></i>
-        </div>
-        <div class="label">
-          {{displayNumAirlines}} airlines
-        </div>
-      </div>
-    </div>
-
-    <div class="five wide column">
-      <div class="ui red statistic">
-        <div class="value">
-          <i class="globe icon"></i>
-        </div>
-        <div class="label">
-          {{displayNumFlights}} flights
-        </div>
-      </div>
-    </div>
-
-    <div class="five wide column">
-      <div class="ui blue statistic">
-        <div class="value">
-          <i class="balance scale icon"></i>
-        </div>
-        <div class="label">
-          Average flights per airline: {{displayAverage}}
-        </div>
-      </div>
-    </div>
-
-  </div>
-{{/with}}
-
   <img src="/airport.jpg" class="ui centered large image"alt="Airport" style="margin-bottom: 2em;">
 
 <footer class="app-footer">
