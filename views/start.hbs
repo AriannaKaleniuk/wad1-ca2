@@ -8,6 +8,79 @@
 
   <img src="/airport.jpg" class="ui centered large image"alt="Airport" style="margin-bottom: 2em;">
 
+
+<h3 class="ui header">App Statistics</h3>
+
+<p>
+  The Airline Flights app now contains:
+</p>
+
+{{#with stats}}
+  <div class="ui center aligned grid">
+
+    <div class="five wide column">
+      <div class="ui statistic">
+        <div class="value">
+          <i class="plane icon"></i>
+        </div>
+        <div class="label">
+          {{displayNumAirlines}} airlines
+        </div>
+      </div>
+    </div>
+
+    <div class="five wide column">
+      <div class="ui red statistic">
+        <div class="value">
+          <i class="globe icon"></i>
+        </div>
+        <div class="label">
+          {{displayNumFlights}} flights
+        </div>
+      </div>
+    </div>
+
+    <div class="five wide column">
+      <div class="ui blue statistic">
+        <div class="value">
+          <i class="balance scale icon"></i>
+        </div>
+        <div class="label">
+          Average flights per airline: {{displayAverage}}
+        </div>
+      </div>
+    </div>
+
+<div class="ui center aligned grid">
+
+  <div class="eight wide column">
+    <div class="ui yellow statistic">
+      <div class="value">
+        <i class="star icon"></i>
+      </div>
+      <div class="label">
+        Most flights: {{displayMostFlights}} <br>
+        {{displayMostFlightsAirline}}
+      </div>
+    </div>
+  </div>
+
+  <div class="eight wide column">
+    <div class="ui green statistic">
+      <div class="value">
+        <i class="circle outline icon"></i>
+      </div>
+      <div class="label">
+        Least flights: {{displayLeastFlights}} <br>
+        {{displayLeastFlightsAirline}}
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+{{/with}}
+
 <footer class="app-footer">
   <h3>AIRLINE FLIGHTS APP</h3>
   <p>CA1 project for the WebApp Development Module.</p>
