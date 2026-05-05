@@ -2,6 +2,19 @@
 
 import { Low } from "lowdb";
 import { JSONFile } from "lowdb/node";
+import logger from '../utils/logger.js';
+import { v2 as cloudinary } from "cloudinary";
+import fs from "fs/promises";
+import path from "path";
+import dotenv from "dotenv";
+
+dotenv.config({ quiet: true });
+
+cloudinary.config({
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
+});
 
 class JsonStore {
   constructor(file, defaults) {
@@ -66,7 +79,55 @@ class JsonStore {
     data[0][arr].splice(index, 1, obj);
     await this.db.write();
   }
+
+  async addToCloudinary(file) {
+    if (!file) {
+      return { url: "/airport.jpg", public_id: "" };
+    }
+
+    if (process.env.CLOUDINARY_CLOUD_NAME && process.env.CLOUDINARY_API_KEY && process.env.CLOUDINARY_API_SECRET) {
+      const result = await cloudinary.uploader.upload(file.tempFilePath);
+      logger.info("Cloudinary result:", result);
+
+      try {
+        await fs.unlink(file.tempFilePath);
+        logger.info("Temporary file deleted");
+      } catch (err) {
+        logger.warn("Temp file deletion failed:", err);
+      }
+      
+      return {
+  url: result.secure_url,
+  public_id: result.public_id,
+};
+}
+
+    await fs.mkdir("./public/uploads", { recursive: true });
+    const filename = Date.now() + "-" + file.name.replaceAll(" ", "-");
+    const destination = path.join("./public/uploads", filename);
+    await fs.copyFile(file.tempFilePath, destination);
+    try {
+      await fs.unlink(file.tempFilePath);
+    } catch (err) {
+      logger.warn("Temp file deletion failed:", err);
+    }
+    return { url: "/uploads/" + filename, public_id: "" };
+  }
+
+  async deleteFromCloudinary(publicId) {
+    if (!publicId) {
+      return;
+    }
+    return new Promise((resolve, reject) => {
+      cloudinary.uploader.destroy(publicId, (result, err) => {
+        if (err) {
+          reject(err);
+        } else {
+          resolve(result);
+        }
+      });
+    });
+  }
 }
 
 export default JsonStore;
-

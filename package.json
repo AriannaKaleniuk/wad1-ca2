@@ -1,7 +1,7 @@
 {
-  "name": "ca1-app",
+  "name": "airline-flights-assignment2",
   "version": "1.0.0",
-  "description": "CA1 starter app",
+  "description": "Assignment 2 Airline Flights App",
   "type": "module",
   "main": "server.js",
   "scripts": {
@@ -9,15 +9,22 @@
   },
   "keywords": [
     "node",
-    "express"
+    "express",
+    "handlebars"
   ],
   "dependencies": {
+    "body-parser": "^2.2.2",
+    "cloudinary": "^2.10.0",
+    "cookie-parser": "^1.4.7",
     "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
     "express-handlebars": "^8.0.4",
     "lowdb": "^7.0.1",
+    "uuid": "^13.0.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {
+    "dotenv": "^16.6.1",
     "nodemon": "^3.1.11"
   }
 }

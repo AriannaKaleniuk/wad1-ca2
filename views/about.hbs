@@ -3,33 +3,55 @@
 <section class="ui center aligned segment about-page">
   <h2>About</h2>
 
- <div class="contact-block">
-  <h3 class="ui header">Contact Details</h3>
+  <div class="contact-block">
+    <h3 class="ui header">Contact Details</h3>
 
-  {{#with info}}
-  <div class="contact-grid">
-    <div>
-      <strong>Name:</strong> {{creators.0.name}}
-    </div>
-
-    <div>
-      <strong>Location:</strong> {{location}}
-    </div>
-
-    <div>
-      <strong>Email:</strong> 20118301@setu.ie
-    </div>
-
-    <div>
-      <strong>University:</strong> SETU Waterford
-    </div>
+    {{#with info}}
+      <div class="contact-grid">
+        <div><strong>Name:</strong> {{creators.0.name}}</div>
+        <div><strong>Location:</strong> {{location}}</div>
+        <div><strong>Email:</strong> 20118301@setu.ie</div>
+        <div><strong>University:</strong> SETU Waterford</div>
+      </div>
+    {{/with}}
   </div>
-  {{/with}}
-</div>
 
   <div class="ui segment about-card map-card">
     <h3 class="ui header">Location Map</h3>
     <img src="/map.png" class="ui centered large rounded image" alt="Map">
+  </div>
+
+  <div class="stats-bottom">
+    <h3 class="ui header">App and User Statistics</h3>
+
+    {{#with stats}}
+      <div class="ui five mini statistics app-stats">
+        <div class="statistic">
+          <div class="value"><i class="users icon"></i></div>
+          <div class="label">{{totalUsers}} users</div>
+        </div>
+
+        <div class="statistic">
+          <div class="value"><i class="plane icon"></i></div>
+          <div class="label">{{totalAirlines}} total airlines</div>
+        </div>
+
+        <div class="statistic">
+          <div class="value"><i class="globe icon"></i></div>
+          <div class="label">{{totalFlights}} total flights</div>
+        </div>
+
+        <div class="statistic">
+          <div class="value"><i class="user icon"></i></div>
+          <div class="label">{{userAirlines}} of my airlines</div>
+        </div>
+
+        <div class="statistic">
+          <div class="value"><i class="ticket alternate icon"></i></div>
+          <div class="label">{{userFlights}} of my flights</div>
+        </div>
+      </div>
+    {{/with}}
   </div>
 
   <div class="stats-bottom">
@@ -38,53 +60,28 @@
     <div class="ui five mini statistics app-stats">
       {{#with info}}
         <div class="statistic">
-          <div class="value">
-            <i class="plane icon"></i>
-          </div>
-          <div class="label">
-            App Title: <br>
-            {{appTitle}}
-          </div>
+          <div class="value"><i class="plane icon"></i></div>
+          <div class="label">App Title: <br>{{appTitle}}</div>
         </div>
 
         <div class="statistic">
-          <div class="value">
-            <i class="code branch icon"></i>
-          </div>
-          <div class="label">
-            Version: <br>
-            {{version}}
-          </div>
+          <div class="value"><i class="code branch icon"></i></div>
+          <div class="label">Version: <br>{{version}}</div>
         </div>
 
         <div class="statistic">
-          <div class="value">
-            <i class="map pin icon"></i>
-          </div>
-          <div class="label">
-            Made In: <br>
-            {{location}}
-          </div>
+          <div class="value"><i class="map pin icon"></i></div>
+          <div class="label">Made In: <br>{{location}}</div>
         </div>
 
         <div class="statistic">
-          <div class="value">
-            <i class="user icon"></i>
-          </div>
-          <div class="label">
-            Created By: <br>
-            {{creators.0.name}}
-          </div>
+          <div class="value"><i class="user icon"></i></div>
+          <div class="label">Created By: <br>{{creators.0.name}}</div>
         </div>
 
         <div class="statistic">
-          <div class="value">
-            <i class="user plus icon"></i>
-          </div>
-          <div class="label">
-            With help from: <br>
-            Web App Dev
-          </div>
+          <div class="value"><i class="user plus icon"></i></div>
+          <div class="label">With help from: <br>Web App Dev</div>
         </div>
       {{/with}}
     </div>

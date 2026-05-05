@@ -16,7 +16,7 @@ body {
 }
 
 .ui.menu {
-  background-color: #6d6c586f !important;
+  background-color: rgba(151, 137, 137, 0.274)!important;
 }
 
 .ui.menu .item a {
@@ -46,7 +46,7 @@ body {
 
 .ui.segment {
   background-image: url("/fon.jpg");
-  background-size: cover;
+ background-size: cover;
   background-position: center;
   border-radius: 10px;
   box-shadow: 0 3px 10px #00000026;
@@ -92,12 +92,97 @@ h2 {
   margin: 0 auto;
 }
 
-.stats-bottom {
-  margin-top: 20px;
-  text-align: center;
-  background: transparent !important;
-  box-shadow: none !important;
-  border: none !important;
+
+.name {
+  padding-top: 22.5px;
+  padding-right: 5px;
+  line-height: 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  padding-right: 10px;
+}
+
+.ui.avatar.image {
+  margin-left: 5px;
 }
 
 
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-box i {
+  font-size: 40px;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.stat-box h3 {
+  margin: 5px 0;
+}
+
+.main-title {
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.airline-detail-image {
+  display: block;
+  width: 360px;
+  max-height: 220px;
+  object-fit: contain;
+  margin: 10px auto 25px auto;
+  border-radius: 12px;
+  filter: none;
+  background: rgba(255, 255, 255, 0.45);
+  padding: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.ui.form {
+  background: rgba(151, 137, 137, 0.4);
+  border-radius: 10px;
+}
+
+.dashboard-inline-form {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.dashboard-inline-form input {
+  width: 260px !important;
+}
+
+.dashboard-inline-form select {
+  width: auto !important;
+  height: 38px;
+}
+
+.dashboard-inline-form button {
+  height: 38px;
+}
+
+.rating {
+  margin-top: 5px;
+  font-size: 18px;
+  color: gold;
+}
+
+.ui.segment img {
+  margin-top: 20px;
+  border-radius: 10px;
+}

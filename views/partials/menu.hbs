@@ -1,16 +1,19 @@
 <nav class="ui stackable menu">
-
-  <header class="ui header item"> 
-    <a href="/"> AIRLINE FLIGHTS APP </a>
-    </header>
-  
+  <header class="ui header item">
+    <a href="/start">AIRLINE FLIGHTS APP</a>
+  </header>
   <div class="right menu">
-    <a id="dashboard" class="item" href="/dashboard"> Dashboard  </a>
-    <a id="about" class="item" href="/about"> About  </a>
+    <span class="user">
+      <span class="name">{{fullname}}</span>
+      <img src="{{imageUrl picture}}" class="ui avatar image">
+    </span>
+    <a id="start" class="item" href="/start">Home</a>
+    <a id="dashboard" class="item" href="/dashboard">Dashboard</a>
+    <a id="about" class="item" href="/about">About</a>
+    <a id="logout" class="item" href="/logout">Logout</a>
   </div>
-
 </nav>
 
 <script>
- document.querySelector("#{{id}}")?.classList.add("active");
+  document.querySelector("#{{id}}")?.classList.add("active");
 </script>

@@ -4,7 +4,9 @@
       "id": "01",
       "title": "Ryanair",
       "country": "Ireland",
-      "image": "ryanair.jpg",
+      "image": "/ryanair.jpg",
+      "imageid": "",
+      "rating": 4,
       "flights": [
         {
           "id": "101",
@@ -24,13 +26,17 @@
           "time": "18:05",
           "duration": "2h 55m"
         }
-      ]
+      ],
+      "userid": "user-01",
+      "date": "2026-05-04"
     },
     {
       "id": "02",
       "title": "Aer Lingus",
       "country": "Ireland",
-      "image":"aer-lingus.jpg",
+      "image": "/aer-lingus.jpg",
+      "imageid": "",
+      "rating": 5,
       "flights": [
         {
           "id": "201",
@@ -50,13 +56,17 @@
           "time": "16:35",
           "duration": "1h 35m"
         }
-      ]
+      ],
+      "userid": "user-01",
+      "date": "2026-05-04"
     },
     {
       "id": "03",
       "title": "Qatar Airways",
       "country": "Qatar",
-      "image": "qatar-airways.jpg",
+      "image": "/qatar-airways.jpg",
+      "imageid": "",
+      "rating": 5,
       "flights": [
         {
           "id": "301",
@@ -70,13 +80,17 @@
           "time": "13:40",
           "duration": "2h 05m"
         }
-      ]
+      ],
+      "userid": "user-01",
+      "date": "2026-05-04"
     },
     {
       "id": "04",
       "title": "Emirates",
       "country": "United Arab Emirates",
-      "image": "emirates.jpg",
+      "image": "/emirates.jpg",
+      "imageid": "",
+      "rating": 5,
       "flights": [
         {
           "id": "401",
@@ -90,7 +104,33 @@
           "time": "19:10",
           "duration": "7h 05m"
         }
-      ]
+      ],
+      "userid": "user-01",
+      "date": "2026-05-04"
+    },
+    {
+      "id": "25f918b7-b1db-484e-9219-0ecf7da722d3",
+      "userid": "7495dbf9-6b9b-4074-9a2a-a77707888daf",
+      "title": "rh",
+      "country": "dg",
+      "image": "https://res.cloudinary.com/dmzpbtoyk/image/upload/v1777953302/irnxqe2jqqinpsshdk3j.jpg",
+      "imageid": "irnxqe2jqqinpsshdk3j",
+      "rating": 5,
+      "flights": [
+        {
+          "id": "697ae8a5-8be8-46c9-9a07-c87843574221",
+          "destination": "кпркв",
+          "time": "4ц",
+          "duration": "44"
+        },
+        {
+          "id": "2000447f-1cd3-46ad-b013-41f35b49d4e0",
+          "destination": "уыкр",
+          "time": "9",
+          "duration": "5"
+        }
+      ],
+      "date": "2026-05-05T03:54:59.164Z"
     }
   ]
 }

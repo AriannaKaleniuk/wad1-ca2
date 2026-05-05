@@ -1,88 +1,41 @@
-{{> menu}}
+{{> menu id="start"}}
 
 <section class="ui center aligned middle aligned segment">
-  <h2>Welcome to Ari's Airline Flights!</h2>
+<h2 class="main-title">Welcome to  Ari's Airline Flights</h2>
   <p>
     Here you will find a collection of airline routes designed to help users explore destinations around the world.
   </p>
 
-  <img src="/airport.jpg" class="ui centered large image"alt="Airport" style="margin-bottom: 2em;">
+<img src="/airport.jpg" class="ui centered large image" style="margin-bottom: 2em;">
+  <h3 class="ui header">Your App Statistics </h3>
+  <p>The Airline Flights app now contains:</p>
 
+  {{#with stats}}
+<div class="stats-container">
 
-<h3 class="ui header">App Statistics</h3>
-
-<p>
-  The Airline Flights app now contains:
-</p>
-
-{{#with stats}}
-  <div class="ui center aligned grid">
-
-    <div class="five wide column">
-      <div class="ui statistic">
-        <div class="value">
-          <i class="plane icon"></i>
-        </div>
-        <div class="label">
-          {{displayNumAirlines}} airlines
-        </div>
-      </div>
-    </div>
-
-    <div class="five wide column">
-      <div class="ui red statistic">
-        <div class="value">
-          <i class="globe icon"></i>
-        </div>
-        <div class="label">
-          {{displayNumFlights}} flights
-        </div>
-      </div>
-    </div>
-
-    <div class="five wide column">
-      <div class="ui blue statistic">
-        <div class="value">
-          <i class="balance scale icon"></i>
-        </div>
-        <div class="label">
-          Average flights per airline: {{displayAverage}}
-        </div>
-      </div>
-    </div>
-
-<div class="ui center aligned grid">
-
-  <div class="eight wide column">
-    <div class="ui yellow statistic">
-      <div class="value">
-        <i class="star icon"></i>
-      </div>
-      <div class="label">
-        Most flights: {{displayMostFlights}} <br>
-        {{displayMostFlightsAirline}}
-      </div>
-    </div>
+  <div class="stat-box">
+    <i class="plane icon"></i>
+    <h3>{{displayNumAirlines}}</h3>
+    <p>Airlines</p>
   </div>
 
-  <div class="eight wide column">
-    <div class="ui green statistic">
-      <div class="value">
-        <i class="circle outline icon"></i>
-      </div>
-      <div class="label">
-        Least flights: {{displayLeastFlights}} <br>
-        {{displayLeastFlightsAirline}}
-      </div>
-    </div>
+  <div class="stat-box">
+    <i class="globe icon"></i>
+    <h3>{{displayNumFlights}}</h3>
+    <p>Flights</p>
+  </div>
+
+  <div class="stat-box">
+    <i class="balance scale icon"></i>
+    <h3>{{displayAverage}}</h3>
+<p>Avg Rating</p>
   </div>
 
 </div>
-  </div>
-{{/with}}
+  {{/with}}
 
-<footer class="app-footer">
-  <h3>AIRLINE FLIGHTS APP</h3>
-  <p>CA1 project for the WebApp Development Module.</p>
-</footer>
+  <footer class="app-footer">
+    <h3>AIRLINE FLIGHTS APP</h3>
+    <p>CA2 project for the WebApp Development Module.</p>
+  </footer>
 </section>

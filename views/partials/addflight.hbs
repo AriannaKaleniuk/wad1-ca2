@@ -1,0 +1,17 @@
+<form class="ui stacked segment form" action="/flight/{{id}}/addflight" method="POST">
+  <div class="three fields">
+    <div class="field">
+      <label>Destination</label>
+      <input type="text" name="destination" autofocus required title="Please include a destination" placeholder="Destination">
+    </div>
+    <div class="field">
+      <label>Time</label>
+      <input type="text" name="time" required title="Please include a time" placeholder="Time">
+    </div>
+    <div class="field">
+      <label>Duration</label>
+      <input type="text" name="duration" required title="Please include a duration" placeholder="Duration">
+    </div>
+  </div>
+  <button class="ui blue submit button">Add Flight</button>
+</form>

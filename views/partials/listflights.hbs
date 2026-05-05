@@ -1,4 +1,4 @@
-{{#if singleAirline.flights.length}}
+{{#if flights.length}}
 
 <table class="ui unstackable striped table">
   <thead>
@@ -6,17 +6,37 @@
       <th>Destination</th>
       <th>Time</th>
       <th>Duration</th>
+      <th>Edit</th>
+      <th>Delete</th>
     </tr>
   </thead>
 
   <tbody>
-    {{#each singleAirline.flights}}
-      <tr>
-        <td>{{destination}}</td>
-        <td>{{time}}</td>
-        <td>{{duration}}</td>
-      </tr>
-    {{/each}}
+{{#each flights}}
+<tr>
+  <td>
+    <form action="/flight/{{../id}}/updateflight/{{id}}" method="POST">
+      <input type="text" name="destination" value="{{destination}}" required>
+  </td>
+  <td>
+      <input type="text" name="time" value="{{time}}" required>
+  </td>
+  <td>
+      <input type="text" name="duration" value="{{duration}}" required>
+  </td>
+  <td>
+      <button class="ui icon button">
+        <i class="pencil alternate icon"></i>
+      </button>
+    </form>
+  </td>
+  <td>
+    <a href="/flight/{{../id}}/deleteflight/{{id}}" class="ui icon red button">
+      <i class="trash icon"></i>
+    </a>
+  </td>
+</tr>
+{{/each}}
   </tbody>
 </table>
 

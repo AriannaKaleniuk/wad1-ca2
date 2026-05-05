@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "firstName": "ari",
+      "lastName": "ka",
+      "email": "sun@simpson.com",
+      "password": "1234",
+      "id": "baa1455a-7da5-48f1-a47e-881a0ca5aead",
+      "picture": {
+        "url": "/uploads/1777917549338-IMG_3577.JPG",
+        "public_id": ""
+      }
+    },
+    {
+      "firstName": "aa",
+      "lastName": "aa",
+      "email": "kjbknjilk@gmail.com",
+      "password": "123",
+      "id": "7495dbf9-6b9b-4074-9a2a-a77707888daf",
+      "picture": {
+        "url": "https://res.cloudinary.com/dmzpbtoyk/image/upload/v1777953272/u57hhb2yn0vrzwdaiabu.jpg",
+        "public_id": "u57hhb2yn0vrzwdaiabu"
+      }
+    }
+  ]
+}

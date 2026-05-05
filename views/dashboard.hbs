@@ -3,6 +3,32 @@
 <section class="ui left aligned middle aligned segment">
   <h2>Airline App Dashboard</h2>
 
+<form class="ui form dashboard-inline-form" action="/dashboard" method="GET">
+
+  <input
+    type="text"
+    name="searchTerm"
+    placeholder="Search airline or country"
+    value="{{search}}"
+  >
+
+  <select name="sort">
+    <option value="">Sort by</option>
+    <option value="title" {{#if titleSelected}}selected{{/if}}>Title</option>
+    <option value="country" {{#if countrySelected}}selected{{/if}}>Country</option>
+    <option value="flights" {{#if flightsSelected}}selected{{/if}}>Flights</option>
+    <option value="rating" {{#if ratingSelected}}selected{{/if}}>Rating</option>
+  </select>
+
+  <select name="order">
+    <option value="asc" {{#if ascSelected}}selected{{/if}}>↑</option>
+    <option value="desc" {{#if descSelected}}selected{{/if}}>↓</option>
+  </select>
+
+  <button class="ui grey button" type="submit">Sort</button>
+
+</form>
+
   {{#unless airlines}}
     <h3 class="ui message">
       Start adding your airlines!
@@ -12,29 +38,47 @@
 {{#each airlines}}
   <section class="ui left aligned middle aligned segment">
 
-    <img src="/{{image}}" class="ui small left floated image">
+    <img src="{{image}}" class="ui small left floated image">
 
     <h3 class="ui header">
       {{title}}
     </h3>
 
-{{#if flights.length}}
-      <p>Total flights: {{flights.length}}</p>
-    {{else}}
-      <p>Empty airline collection!</p>
-    {{/if}}
+    <div class="rating">
+  {{stars rating}}
+</div>
 
-  <a href="/flight/{{id}}" class="ui small primary button">
-  <i class="plane icon"></i>
-  View Details
-  </a>
+<p class="rating-text">
+  {{highlightPopular rating}}
+</p>
 
-    <div class="ui clearing divider"></div>
+      <p>Country: {{country}}</p>
 
-  </section>
-{{/each}}
-<footer class="app-footer">
-  <h3>AIRLINE FLIGHTS APP</h3>
-  <p>CA1 project for the WebApp Development Module.</p>
-</footer>
+      {{#if flights.length}}
+        <p>Total flights: {{flights.length}}</p>
+      {{else}}
+        <p>Empty airline collection!</p>
+      {{/if}}
+
+      <a href="/flight/{{id}}" class="ui small primary button">
+        <i class="plane icon"></i>
+        View Details
+      </a>
+
+      <a href="/dashboard/deleteairline/{{id}}" class="ui small red button">
+        <i class="trash icon"></i>
+        Delete
+      </a>
+
+      <div class="ui clearing divider"></div>
+
+    </section>
+  {{/each}}
+
+  {{> addairline}}
+
+  <footer class="app-footer">
+    <h3>AIRLINE FLIGHTS APP</h3>
+    <p>CA2 project for the WebApp Development Module.</p>
+  </footer>
 </section>

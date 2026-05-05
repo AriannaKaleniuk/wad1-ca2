@@ -1,25 +1,46 @@
 'use strict';
 
-//shows messages in the console
 import logger from "../utils/logger.js";
-//getting app information from JSON
 import appStore from '../models/app-store.js';
+import flightStore from '../models/flight-store.js';
+import userStore from '../models/user-store.js';
+import accounts from './accounts.js';
 
-//controller for about page
 const about = {
-    //loads about page
-  createView(request, response) {
-    //getting app info from store
+createView(request, response) {
+  logger.info("About page loading!");
+
+  const loggedInUser = accounts.getCurrentUser(request);
+  if (!loggedInUser) {
+    response.redirect('/login');
+    return;
+  }
+
     const appInfo = appStore.getAppInfo();
-        //data sends to hbs view
+    const allUsers = userStore.getAllUsers();
+    const allAirlines = flightStore.getAllAirlines();
+    const userAirlines = flightStore.getUserAirlines(loggedInUser.id);
+
+    const totalFlights = allAirlines.reduce((total, airline) => total + airline.flights.length, 0);
+    const userFlights = userAirlines.reduce((total, airline) => total + airline.flights.length, 0);
+
     const viewData = {
       title: "About",
       id: "about",
       info: appInfo[0],
+      fullname: loggedInUser.firstName + ' ' + loggedInUser.lastName,
+      picture: loggedInUser.picture,
+      stats: {
+        totalUsers: allUsers.length,
+        totalAirlines: allAirlines.length,
+        totalFlights: totalFlights,
+        userAirlines: userAirlines.length,
+        userFlights: userFlights,
+      },
     };
-       //render for about.hbs page
+
     response.render("about", viewData);
   },
 };
-//makes it be able to be used in routes
+
 export default about;
